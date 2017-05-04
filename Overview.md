@@ -1,6 +1,9 @@
-# Barony
-_A Drupal installation profile for Society for Creative Anachronism websites._
-***
-This was originally build for the [Barony of Caerthe](www.caerthe-sca.org) in the Outlands, the Denver branch of the SCA.
+# Components
+There are several main components that you can choose to add to your site.  Each is a featurized module.
 
+* barony_announcements
+* barony_awards
+* barony_courts
+* barony_events
+* barony_offices
 
